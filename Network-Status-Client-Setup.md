@@ -71,7 +71,7 @@ Configure the app modifying [app.json](https://github.com/Machete3000/etc-net-in
 		"LISTENING_PORT"  : "30303", // eth listening port (only used for display)
 		"INSTANCE_NAME"   : "", // whatever you wish to name your node
 		"CONTACT_DETAILS" : "", // add your contact details here if you wish (email/skype)
-		"WS_SERVER"       : "wss://rpc.etcstats.net", // path to etc-netstats WebSockets api server
+		"WS_SERVER"       : "ws://rpc.etcstats.net", // path to etc-netstats WebSockets api server
 		"WS_SECRET"       : "", // WebSockets api server secret used for login
 	}
 ```
