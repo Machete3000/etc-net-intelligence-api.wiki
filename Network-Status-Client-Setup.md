@@ -72,7 +72,7 @@ Configure the app modifying [app.json](https://github.com/Machete3000/etc-net-in
 		"INSTANCE_NAME"   : "", // whatever you wish to name your node
 		"CONTACT_DETAILS" : "", // add your contact details here if you wish (email/skype)
 		"WS_SERVER"       : "ws://rpc.etcstats.net", // path to etc-netstats WebSockets api server
-		"WS_SECRET"       : "", // WebSockets api server secret used for login
+		"WS_SECRET"       : "5ceuMix4qSM6APj7QwTPU", // WebSockets api server secret used for login
 	}
 ```
 
