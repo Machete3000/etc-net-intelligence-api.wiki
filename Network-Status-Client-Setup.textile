@@ -1,1 +1,7 @@
-\
+I'd like to add a node.  Please explain how.  Here is info....
+
+enode://5e4813102844f0fbe6b089e30ca0763dd45863e97c5f87168fa0172dce2497aaca9f7b355217f3cc0b2a9739f9ef2e87e193a34d4bcd95fb81d11a28ab0f24b6@34.233.12.29:30303   
+
+Parity node w/ domain etcplanet.org .
+
+Please reply confirming the info above is valid and you have all you need... cseberino@gmail.com 
