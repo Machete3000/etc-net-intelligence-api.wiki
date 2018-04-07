@@ -3,6 +3,6 @@ Use the instructions in the README.
 Set `WS_SERVER` and `WS_SECRET` as below.
 
 ```
-      "WS_SERVER"       : "ws://stats.ethc.io",
-      "WS_SECRET"       : "adslk98haLDu2398923dkjaDEja3298", // see https://github.com/Machete3000/etc-net-intelligence-api
+      "WS_SERVER"       : "ws://rpc.etcstats.net",
+      "WS_SECRET"       : "5ceuMix4qSM6APj7QwTPU", // see https://github.com/Machete3000/etc-net-intelligence-api
 ```
